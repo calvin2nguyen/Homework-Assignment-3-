@@ -36,7 +36,7 @@ export default function App() {
       setLoading(false);
     }
   }
-
+// eslint-disable-next-line react-hooks/exhaustive-deps
   useEffect(() => {
     fetchMovies("", 1);
   }, []);
@@ -52,6 +52,7 @@ export default function App() {
 
   useEffect(() => {
     fetchMovies(query, page);
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [page]);
 
   let sortedMovies = [...movies];
